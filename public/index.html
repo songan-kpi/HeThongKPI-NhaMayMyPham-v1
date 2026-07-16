@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hệ thống KPI — Nhà máy Mỹ phẩm</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginView" class="login-wrap">
+  <div class="login-card">
+    <h1>🏭 Hệ thống KPI</h1>
+    <div class="sub">Nhà máy Mỹ phẩm — Quản trị chỉ số</div>
+    <form id="loginForm">
+      <label>Tài khoản</label>
+      <input id="lu" autocomplete="username" placeholder="tên đăng nhập">
+      <label>Mật khẩu</label>
+      <input id="lp" type="password" autocomplete="current-password" placeholder="mật khẩu">
+      <label style="display:flex;align-items:center;gap:8px;font-weight:400;margin-top:8px;cursor:pointer">
+        <input id="lremember" type="checkbox" checked style="width:auto"> Ghi nhớ đăng nhập (30 ngày)
+      </label>
+      <button class="btn" type="submit">Đăng nhập</button>
+      <div class="err" id="loginErr"></div>
+    </form>
+    <div class="demo">
+      <b>Tài khoản demo:</b><br>
+      admin / admin123 · bgd / bgd123 · tp.qa / tp123<br>
+      to.sx / to123 · nv.sx / nv123
+    </div>
+  </div>
+</div>
+
+<!-- APP -->
+<div id="appView" class="hidden">
+  <div class="topbar">
+    <span class="logo">🏭 KPI</span>
+    <nav id="nav">
+      <a data-page="dashboard" class="active">📊 Dashboard</a>
+      <a data-page="table">📋 Bảng chỉ số</a>
+      <a data-page="input">✏️ Nhập liệu</a>
+      <a data-page="admin" id="navAdmin">⚙️ Quản trị</a>
+    </nav>
+    <span class="spacer"></span>
+    <span class="user"><b id="uName"></b><span id="uRole"></span></span>
+    <button class="btn sm" id="logoutBtn">Thoát</button>
+  </div>
+  <div class="wrap">
+    <div id="page-dashboard"></div>
+    <div id="page-table" class="hidden"></div>
+    <div id="page-input" class="hidden"></div>
+    <div id="page-admin" class="hidden"></div>
+  </div>
+</div>
+
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>

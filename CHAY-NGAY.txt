@@ -1,0 +1,32 @@
+========================================
+  HỆ THỐNG KPI — NHÀ MÁY MỸ PHẨM
+  Hướng dẫn chạy nhanh
+========================================
+
+YÊU CẦU:
+  - Cài Node.js (tải tại https://nodejs.org)
+
+CÁCH CHẠY:
+  1. Giải nén thư mục này ra ổ đĩa.
+  2. Mở Terminal / Command Prompt tại thư mục này.
+  3. Gõ lệnh:  node server.js
+  4. Mở trình duyệt:  http://localhost:3000
+
+ĐĂNG NHẬP:
+  - Quản trị:  admin / admin123
+  - Ban Giám đốc (chỉ xem):  bgd / bgd123
+  - Nhân viên:  SA001 / songan001  ...  SA700 / songan700
+
+NẠP DỮ LIỆU MẪU (tuỳ chọn):
+  node seed-demo.js
+
+TÀI LIỆU (thư mục HuongDan):
+  - HuongDan-DayDu.pdf       : hướng dẫn sử dụng đầy đủ
+  - HuongDan-TomTat.pptx     : bản trình chiếu tóm tắt
+  - CachTao-PhanMem-Khoe.pdf : giải thích cách tạo phần mềm
+
+GHI CHÚ:
+  - Dữ liệu lưu trong data/db.json (tự tạo khi chạy lần đầu).
+  - Đây là bản prototype chạy nội bộ. Để đưa lên Internet cho
+    nhiều người, xem mục "Đưa lên Cloud" trong README.md.
+========================================

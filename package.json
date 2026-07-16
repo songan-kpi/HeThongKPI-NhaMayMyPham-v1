@@ -1,0 +1,15 @@
+{
+  "name": "kpi-nhamay-myphay",
+  "version": "1.0.0",
+  "description": "He thong KPI Nha may My pham",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "pg": "^8.11.5"
+  }
+}
